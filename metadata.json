@@ -1,0 +1,8 @@
+{
+  "description": "An application to identify locations from photos and provide details using Gemini and Google Maps.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "name": "Copy of WAY Finder Ai222"
+}
